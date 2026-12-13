@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fff7fb" />
+    <title>Happy Birthday Najmaa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="confetti" aria-hidden="true"></canvas>
+
+    <main>
+      <section class="gate screen active" id="gate">
+        <div class="gate-card">
+          <div class="lock-mark" aria-hidden="true">♡</div>
+          <p class="eyebrow">A little surprise</p>
+          <h1>For Najmaa <span>୨୧</span></h1>
+          <p class="gate-copy">Ada pesan khusus yang hanya bisa dibuka dengan kode rahasia.</p>
+          <form id="password-form">
+            <label for="password">Kode rahasia</label>
+            <div class="password-row">
+              <input id="password" type="password" inputmode="numeric" placeholder="Masukkan kode" autocomplete="off" />
+              <button class="icon-button" id="toggle-password" type="button" aria-label="Tampilkan password">◉</button>
+            </div>
+            <p class="form-error" id="password-error" role="alert"></p>
+            <button class="primary-button" type="submit">Buka surprise <span>→</span></button>
+          </form>
+        </div>
+      </section>
+
+      <section class="birthday screen" id="birthday">
+        <nav class="topbar">
+          <div class="brand">happy birthday</div>
+          <button class="music-button" id="music-button" type="button" aria-label="Putar musik">♫</button>
+        </nav>
+
+        <div class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Today is all yours</p>
+            <h1>Happy Birthday,<br /><em>Najmaa</em>!</h1>
+            <p class="hero-text">Semoga hari ini dan semua hari setelahnya penuh dengan hal-hal baik yang membuatmu tersenyum.</p>
+            <button class="primary-button" id="start-games" type="button">Mulai petualangan <span>↓</span></button>
+          </div>
+          <div class="cake-wrap" aria-label="Ilustrasi kue ulang tahun">
+            <div class="sparkle s1">✦</div>
+            <div class="sparkle s2">✦</div>
+            <div class="cake">
+              <div class="candle"><i></i></div>
+              <div class="icing"></div>
+              <div class="cake-top"></div>
+              <div class="cake-body"><span>♡</span></div>
+              <div class="cake-base"></div>
+            </div>
+          </div>
+        </div>
+
+        <section class="games" id="games">
+          <div class="section-heading">
+            <p class="eyebrow">Tiny celebrations</p>
+            <h2>Mini games untukmu</h2>
+          </div>
+
+          <div class="game-grid">
+            <article class="game-card">
+              <div class="game-head">
+                <span class="game-number">01</span>
+                <div>
+                  <h3>Match the moments</h3>
+                  <p>Temukan semua pasangan kartu.</p>
+                </div>
+              </div>
+              <div class="memory-board" id="memory-board" aria-label="Permainan mencocokkan kartu"></div>
+              <p class="game-status" id="memory-status">0 / 6 pasangan</p>
+            </article>
+
+            <article class="game-card">
+              <div class="game-head">
+                <span class="game-number">02</span>
+                <div>
+                  <h3>Catch some love</h3>
+                  <p>Tangkap 10 hati dalam 15 detik.</p>
+                </div>
+              </div>
+              <div class="catch-area" id="catch-area">
+                <div class="catch-score"><span id="catch-count">0</span>/10</div>
+                <button class="catch-start" id="catch-start" type="button">Mulai</button>
+              </div>
+              <p class="game-status" id="catch-status">Siap saatnya?</p>
+            </article>
+
+            <article class="game-card wish-card">
+              <div class="game-head">
+                <span class="game-number">03</span>
+                <div>
+                  <h3>Make a wish</h3>
+                  <p>Tulis satu harapan kecil.</p>
+                </div>
+              </div>
+              <textarea id="wish-input" maxlength="100" placeholder="Aku berharap..."></textarea>
+              <button class="secondary-button" id="wish-button" type="button">Lempar harapannya ✦</button>
+              <p class="game-status" id="wish-status"></p>
+            </article>
+          </div>
+        </section>
+
+        <footer>
+          <p>Dibuat dengan bahagia untuk <strong>Najmaa</strong> ♡</p>
+        </footer>
+      </section>
+    </main>
+
+    <audio id="birthday-music" loop>
+      <source src="" type="audio/mpeg" />
+    </audio>
+    <script src="script.js"></script>
+  </body>
+</html>
